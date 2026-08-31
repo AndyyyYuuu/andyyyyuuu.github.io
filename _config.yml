@@ -8,7 +8,7 @@ email: andy.s.yu@proton.me
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: andy s yu cs uwaterloo
-description: Andy's homepage, projects, and blog
+description: Andy's homepage and blog
 canonical: https://andyyyyuuu.github.io/
 
 # Links 
@@ -48,3 +48,7 @@ exclude:
   - LICENSE
   - minimal-light.gemspec
   - html_source_file/
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
