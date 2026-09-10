@@ -11,9 +11,11 @@ Deep learning in NLP is my main area of interest. I am looking into the extent t
 
 On the side, I also play jazz on the alto saxophone and flute. 
 
+**You shall know me by the company I keep.** <a href="https://realbarry123.github.io/about/" target="_blank">Barry Yu</a> - more soon...
 
 ## News
 
+- **[Sept. 2026]** I'm super chuffed to be joining UWaterloo's [CompLING Lab](https://compling-wat.com) part-time to work on my passion project!
 - **[May 2026]** I've started a temporary position as Software Developer at a stealth startup!
 
 
