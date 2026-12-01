@@ -5,6 +5,7 @@ tags:
 - math
 blurb: Deriving a closed-form expression for the n-th  Fibonacci number
 date: 2026-07-02 11:24 -0700
+unlisted: 1
 ---
 As a first post, I thought I'd share a derivation that may be of interest to anybody who has recently taken first-year college calculus. 
 
