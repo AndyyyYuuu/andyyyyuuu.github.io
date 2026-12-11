@@ -9,7 +9,7 @@ date: 2026-12-10 17:44 -0500
 Makes about 5 servings. 
 
 Ingredients: 
-- beef brisket, preferably rib finger meet, 1kg
+- beef brisket, preferably rib finger meat, 1kg
 - star anise, 3
 - shiitake mushrooms, 200g fresh or a full bowl dried
 - daikon radish, similar volume as the beef
